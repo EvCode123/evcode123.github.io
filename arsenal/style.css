@@ -1,0 +1,39 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    font-size: 10px;
+    justify-content: space-between;
+    color: rgb(221, 79, 79);
+    background: white;
+}
+
+body {
+    background: rgb(245, 126, 126);
+}
+
+.button1{
+    font-style: italic;
+    font-size: 20px;
+    background: white;
+    border-color: white;
+}
+
+.welcome {
+    font-style: fantasy;
+    font-size: 30px;
+    text-align: center;
+}
+
+.positions {
+    font-style: fantasy;
+    font-size: 20;
+    text-align: center;
+}
+
+.player-photos {
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+}
