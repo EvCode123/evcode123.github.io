@@ -36,7 +36,5 @@ function draw(){
         text("In " + years + " Arsenal placed:", windowWidth / 2, canvasHeight -160);
         text(position,windowWidth/2 + 150, canvasHeight -160);
     }
-    fill("white");
-    rect(windowWidth - 100, canvasHeight - 400, 40, 30);
 
 }

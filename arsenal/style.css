@@ -37,3 +37,15 @@ body {
     flex-wrap: nowrap;
     justify-content: space-around;
 }
+
+img {
+    height: 250px;
+}
+
+.timeline {
+   width: windowWidth;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+}

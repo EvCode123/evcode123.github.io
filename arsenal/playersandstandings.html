@@ -5,51 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GunnerSite</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
 </head>
 <body>
     <div class="header">
         <button class="button1" onclick="document.location='../index.html'">GunnerSite</button>
-        <button class="button1" onclick = "document.location='history.html'">History</button>
-        <button class="button1" onclick = "document.location='trophies.html'">Trophies</button>
-        <button class="button1" onclick = "document.location='playersandstandings.html'">Current Standings and Players</button>
+        <button class="button1" onclick="document.location='history.html'">History</button>
+        <button class="button1" onclick="document.location='trophies.html'">Trophies</button>
+        <button class="button1" onclick="document.location='playersandstandings.html'">Current Standings and Players</button>
     </div>
-    <h1 class = "welcome">Current Standings and Players</h1>
-    <h2 class= "positions">Keepers</h2>
+    <h2 class="welcome">Current Standings and Players</h2>
+    <h3 class="positions">Keepers</h3>
     <div class="player-photos">
-    <img src="david-raya.avif" alt="David Raya">
-    <img src="kepa-arrizabalaga.avif" alt="Kepa Arrizabalaba">
-   <img src="illan-meslier.avif" alt="Illan Meslier">
-</div>
-    <h2 class="positions">Defenders</h2>
-    <div class="player-photos">
-        <img src="william-saliba.avif" alt="William Saliba">
-        <img src="cristian-mosquera.avif" alt="Cristian Mosquera">
-        <img src="ben-white.avif" alt="Ben White">
-        <img src="piero-hincapie.avif" alt="Piero Hincapie">
-        <img src="gabriel.avif" alt="Gabriel">
-        <img src="jurrien-timber.avif" alt="Jurrien Timber">
+        <div><img id="raya" src="Photos/david-raya.avif" alt="David Raya"><p id="raya-caption">David Raya</p></div>
+        <div><img id="kepa" src="Photos/kepa-arrizabalaga.avif" alt="Kepa Arrizabalaga"><p id="kepa-caption">Kepa Arrizabalaga</p></div>
+        <div><img id="meslier" src="Photos/illan-meslier.avif" alt="Illan Meslier"><p id="meslier-caption">Illan Meslier</p></div>
     </div>
+    <br>
+    <br>
+    <br>
+    <h3 class="positions">Defenders</h3>
     <div class="player-photos">
-        <img src="ezri-konsa.avif" alt="Ezri Konsa">
-        <img src="riccardo-calafiori.avif" alt="Riccardo Calafiori">
-        <img src="mls.avif" alt="Myles Lewis-Skelly">
+        <div><img id="saliba" src="Photos/william-saliba.avif" alt="William Saliba"><p id="saliba-caption">William Saliba</p></div>
+        <div><img id="mosquera" src="Photos/cristian-mosquera.avif" alt="Cristhian Mosquera"><p id="mosquera-caption">Cristhian Mosquera</p></div>
+        <div><img id="white" src="Photos/ben-white.avif" alt="Ben White"><p id="white-caption">Ben White</p></div>
+        <div><img id="hincapie" src="Photos/piero-hincapie.avif" alt="Piero Hincapié"><p id="hincapie-caption">Piero Hincapié</p></div>
+        <div><img id="gabriel" src="Photos/gabriel.avif" alt="Gabriel Magalhães"><p id="gabriel-caption">Gabriel Magalhães</p></div>
+        <div><img id="timber" src="Photos/jurrien-timber.avif" alt="Jurriën Timber"><p id="timber-caption">Jurriën Timber</p></div>
     </div>
-    <h2 class="positions">Midfielders</h2>
+    <br>
+    <br>
+    <br>
     <div class="player-photos">
-        <img src="martin-odegaard.avif" alt="Martin Odegaard">
-        <img src="eberechi-eze.avif" alt="Eberechi Eze">
-        <img src="mikel-merino.avif" alt="Mikel Merino">
-        <img src="martin-zubimendi.avif" alt="Martin Zubimendi">
-        <img src="bruno-guimaraes.avif" alt="Bruno Guimaraes">
-        <img src="declan-rice.avif" alt="Declan Rice">
+        <div><img id="konsa" src="Photos/ezri-konsa.avif" alt="Ezri Konsa"><p id="konsa-caption">Ezri Konsa</p></div>
+        <div><img id="calafiori" src="Photos/riccardo-calafiori.avif" alt="Riccardo Calafiori"><p id="calafiori-caption">Riccardo Calafiori</p></div>
+        <div><img id="mls" src="Photos/mls.avif" alt="Myles Lewis-Skelly"><p id="mls-caption">Myles Lewis-Skelly</p></div>
     </div>
-    <h2 class="positions">Forwards</h2>
+    <br>
+    <br>
+    <br>
+    <h3 class="positions">Midfielders</h3>
     <div class="player-photos">
-        <img src="bukayo-saka.avif" alt="Bukayo Saka">
-        <img src="viktor-gyokeres.avif" alt="Viktor Gyokeres">
-        <img src="christos-tzolis.avif" alt="Christos Tzolis">
-        <img src="noni-madueke.avif" alt="Noni Madueke">
-        <img src="kai-havertz.avif" alt="Kai Havertz">
+        <div><img id="odegaard" src="Photos/martin-odegaard.avif" alt="Martin Ødegaard"><p id="odegaard-caption">Martin Ødegaard</p></div>
+        <div><img id="eze" src="Photos/eberechi-eze.avif" alt="Eberechi Eze"><p id="eze-caption">Eberechi Eze</p></div>
+        <div><img id="merino" src="Photos/mikel-merino.avif" alt="Mikel Merino"><p id="merino-caption">Mikel Merino</p></div>
+        <div><img id="zubimendi" src="Photos/martin-zubimendi.avif" alt="Martín Zubimendi"><p id="zubimendi-caption">Martín Zubimendi</p></div>
+        <div><img id="guimaraes" src="Photos/bruno-guimaraes.avif" alt="Bruno Guimarães"><p id="guimaraes-caption">Bruno Guimarães</p></div>
+        <div><img id="rice" src="Photos/declan-rice.avif" alt="Declan Rice"><p id="rice-caption">Declan Rice</p></div>
     </div>
+    <br>
+    <br>
+    <br>
+    <h3 class="positions">Forwards</h3>
+    <div class="player-photos">
+        <div><img id="saka" src="Photos/bukayo-saka.avif" alt="Bukayo Saka"><p id="saka-caption">Bukayo Saka</p></div>
+        <div><img id="gyokeres" src="Photos/viktor-gyokeres.avif" alt="Viktor Gyökeres"><p id="gyokeres-caption">Viktor Gyökeres</p></div>
+        <div><img id="tzolis" src="Photos/christos-tzolis.avif" alt="Christos Tzolis"><p id="tzolis-caption">Christos Tzolis</p></div>
+        <div><img id="madueke" src="Photos/noni-madueke.avif" alt="Noni Madueke"><p id="madueke-caption">Noni Madueke</p></div>
+        <div><img id="havertz" src="Photos/kai-havertz.avif" alt="Kai Havertz"><p id="havertz-caption">Kai Havertz</p></div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <script src="players.js"></script>
 </body>
 </html>

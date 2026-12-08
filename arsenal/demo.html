@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="content">My Div Content</div>
+    <div id="wins">Wins</div>
+    <div id="losses">Losses</div>
+    <script>
+        const divCo = document.getElementById("content");
+        const wins = document.getElementById("wins");
+        const losses = document.getElementById("losses");
+        var myHeaders = new Headers();
+        myHeaders.append("x-apisports-key", "f281314a3a735d82e01e0cae1a0815a6");
+
+        var requestOptions = {
+            method: 'GET',
+            headers: myHeaders,
+            redirect: 'follow'
+        };
+
+        fetch("https://v3.football.api-sports.io/standings?league=39&season=2024&team=42", requestOptions)
+            .then(response => response.json())
+            .then(result => {
+                console.log(result);
+                wins.textContent = ("Wins   " + result.response[0].league.standings[0][0].all.win);
+                losses.textContent = ("Losses   " + result.response[0].league.standings[0][0].all.lose);
+
+
+            })
+            .catch(error => console.log('error', error));
+    </script>
+
+</body>
+
+</html>

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GunnerSite</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
 </head>
 <body>
     <div class="header">
@@ -13,6 +14,12 @@
         <button class="button1" onclick = "document.location='trophies.html'">Trophies</button>
         <button class="button1" onclick = "document.location='playersandstandings.html'">Current Standings and Players</button>
     </div>
-    <h1 class="welcome">History</h1>
+    <h2 class="welcome">History</h2>
+    <div class = "timeline">
+        <h3>Hover to learn</h3>
+        <img id="timeline" src="Photos/timeline.jpg" alt="timeline">
+    </div>
+    <p id="caption">No date selected</p>
+    <script src="timeline.js"></script>
 </body>
 </html>
