@@ -5,25 +5,64 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GunnerSite</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* replaces the <br><br><br> spacers */
+        .player-photos { margin-bottom: 3rem; }
+    </style>
     <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
 </head>
 <body>
+
+    <!-- Navigation -->
     <div class="header">
         <button class="button1" onclick="document.location='../index.html'">GunnerSite</button>
         <button class="button1" onclick="document.location='history.html'">History</button>
         <button class="button1" onclick="document.location='trophies.html'">Trophies</button>
         <button class="button1" onclick="document.location='playersandstandings.html'">Current Standings and Players</button>
     </div>
+
     <h2 class="welcome">Current Standings and Players</h2>
+
+    <!-- Standings (filled in by api.js) -->
+    <div class="tableorganizer">
+        <table>
+            <tr>
+                <td>League</td>
+                <td class="table" id="league"></td>
+            </tr>
+            <tr>
+                <td>Team Name</td>
+                <td class="table" id="teamname"></td>
+            </tr>
+            <tr>
+                <td>Season</td>
+                <td class="table" id="season"></td>
+            </tr>
+            <tr>
+                <td>Wins</td>
+                <td class="table" id="wins"></td>
+            </tr>
+            <tr>
+                <td>Losses</td>
+                <td class="table" id="losses"></td>
+            </tr>
+            <tr>
+                <td>Draws</td>
+                <td class="table" id="draws"></td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="hi"></div>
+
+    <!-- Players -->
     <h3 class="positions">Keepers</h3>
     <div class="player-photos">
         <div><img id="raya" src="Photos/david-raya.avif" alt="David Raya"><p id="raya-caption">David Raya</p></div>
         <div><img id="kepa" src="Photos/kepa-arrizabalaga.avif" alt="Kepa Arrizabalaga"><p id="kepa-caption">Kepa Arrizabalaga</p></div>
         <div><img id="meslier" src="Photos/illan-meslier.avif" alt="Illan Meslier"><p id="meslier-caption">Illan Meslier</p></div>
     </div>
-    <br>
-    <br>
-    <br>
+
     <h3 class="positions">Defenders</h3>
     <div class="player-photos">
         <div><img id="saliba" src="Photos/william-saliba.avif" alt="William Saliba"><p id="saliba-caption">William Saliba</p></div>
@@ -33,17 +72,12 @@
         <div><img id="gabriel" src="Photos/gabriel.avif" alt="Gabriel Magalhães"><p id="gabriel-caption">Gabriel Magalhães</p></div>
         <div><img id="timber" src="Photos/jurrien-timber.avif" alt="Jurriën Timber"><p id="timber-caption">Jurriën Timber</p></div>
     </div>
-    <br>
-    <br>
-    <br>
     <div class="player-photos">
         <div><img id="konsa" src="Photos/ezri-konsa.avif" alt="Ezri Konsa"><p id="konsa-caption">Ezri Konsa</p></div>
         <div><img id="calafiori" src="Photos/riccardo-calafiori.avif" alt="Riccardo Calafiori"><p id="calafiori-caption">Riccardo Calafiori</p></div>
         <div><img id="mls" src="Photos/mls.avif" alt="Myles Lewis-Skelly"><p id="mls-caption">Myles Lewis-Skelly</p></div>
     </div>
-    <br>
-    <br>
-    <br>
+
     <h3 class="positions">Midfielders</h3>
     <div class="player-photos">
         <div><img id="odegaard" src="Photos/martin-odegaard.avif" alt="Martin Ødegaard"><p id="odegaard-caption">Martin Ødegaard</p></div>
@@ -53,9 +87,7 @@
         <div><img id="guimaraes" src="Photos/bruno-guimaraes.avif" alt="Bruno Guimarães"><p id="guimaraes-caption">Bruno Guimarães</p></div>
         <div><img id="rice" src="Photos/declan-rice.avif" alt="Declan Rice"><p id="rice-caption">Declan Rice</p></div>
     </div>
-    <br>
-    <br>
-    <br>
+
     <h3 class="positions">Forwards</h3>
     <div class="player-photos">
         <div><img id="saka" src="Photos/bukayo-saka.avif" alt="Bukayo Saka"><p id="saka-caption">Bukayo Saka</p></div>
@@ -64,12 +96,9 @@
         <div><img id="madueke" src="Photos/noni-madueke.avif" alt="Noni Madueke"><p id="madueke-caption">Noni Madueke</p></div>
         <div><img id="havertz" src="Photos/kai-havertz.avif" alt="Kai Havertz"><p id="havertz-caption">Kai Havertz</p></div>
     </div>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
+
+    <!-- Scripts: after the page content so every element exists when they run -->
+    <script src="api.js"></script>
     <script src="players.js"></script>
 </body>
 </html>

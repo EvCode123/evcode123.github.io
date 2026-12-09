@@ -49,3 +49,20 @@ img {
     flex-wrap: nowrap;
     justify-content: center;
 }
+
+table {
+    background: grey;
+    width: 300px;
+}
+
+.table {
+    background: white;
+    width: 100px;
+}
+
+.tableorganizer {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
