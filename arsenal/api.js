@@ -1,23 +1,40 @@
-const wins = document.getElementById("wins");
-const losses = document.getElementById("losses");
-const draws = document.getElementById("draws");
-const teamname = document.getElementById("teamname");
-const season = document.getElementById("season");
-const league = document.getElementById("league");
+let ida = ["position", "team", "pts", "gp", "wins","draws", "losses", "gd"];
 
-fetch("standings.json")
+fetch("/standings.json")
     .then(response => {
         if (!response.ok) throw new Error(response.status);
         return response.json();
     })
     .then(result => {
         console.log(result);
-        const row = result.standings[0].table.find(r => r.team.tla === "ARS");
-        wins.textContent = row.won;
-        losses.textContent = row.lost;
-        draws.textContent = row.draw;
-        teamname.textContent = row.team.name;
-        season.textContent = result.season.startDate.slice(0, 4);
-        league.textContent = result.competition.name;
+        for(let rounds =0; rounds < 5; rounds++){
+        for(let i = 0; i < ida.length; i++){
+            const changeText = document.getElementById(ida[i] + (rounds+1));
+            if(ida[i] === "position"){
+                changeText.textContent = result.standings[0].table[rounds].position;
+            }
+            if(ida[i] === "team"){
+                changeText.textContent = result.standings[0].table[rounds].team.shortName;
+            }
+            if(ida[i] === "pts"){
+                changeText.textContent = result.standings[0].table[rounds].points;
+            }
+            if(ida[i] === "gp"){
+                changeText.textContent = result.standings[0].table[rounds].playedGames;
+            }
+            if(ida[i] === "wins"){
+                changeText.textContent = result.standings[0].table[rounds].won;
+            }
+            if(ida[i] === "draws"){
+                changeText.textContent = result.standings[0].table[rounds].draw;
+            }
+            if(ida[i] === "losses"){
+                changeText.textContent = result.standings[0].table[rounds].lost;
+            }
+            if(ida[i] === "gd"){
+                changeText.textContent = result.standings[0].table[rounds].goalDifference;
+            }
+        }
+    }
     })
     .catch(error => console.log('error', error));

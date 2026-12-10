@@ -6,7 +6,6 @@
     <title>GunnerSite</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        /* replaces the <br><br><br> spacers */
         .player-photos { margin-bottom: 3rem; }
     </style>
     <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
@@ -24,34 +23,72 @@
     <h2 class="welcome">Current Standings and Players</h2>
 
     <!-- Standings (filled in by api.js) -->
+     <h3 class="welcome">Premier League Table</h3>
     <div class="tableorganizer">
         <table>
             <tr>
-                <td>League</td>
-                <td class="table" id="league"></td>
+                <th>Position   </th>
+                <th>Team   </th>
+                <th>Pts   </th>
+                <th>GP   </th>
+                <th>Wins   </th>
+                <th>Draws   </th>
+                <th>Losses   </th>
+                <th>GD   </th>
             </tr>
             <tr>
-                <td>Team Name</td>
-                <td class="table" id="teamname"></td>
+                <td id="position1"></td>
+                <td id="team1"></td>
+                <td id="pts1"></td>
+                <td id="gp1"></td>
+                <td id="wins1"></td>
+                <td id="draws1"></td>
+                <td id="losses1"></td>
+                <td id="gd1"></td>
             </tr>
             <tr>
-                <td>Season</td>
-                <td class="table" id="season"></td>
+                <td id="position2"></td>
+                <td id="team2"></td>
+                <td id="pts2"></td>
+                <td id="gp2"></td>
+                <td id="wins2"></td>
+                <td id="draws2"></td>
+                <td id="losses2"></td>
+                <td id="gd2"></td>
             </tr>
             <tr>
-                <td>Wins</td>
-                <td class="table" id="wins"></td>
+                <td id="position3"></td>
+                <td id="team3"></td>
+                <td id="pts3"></td>
+                <td id="gp3"></td>
+                <td id="wins3"></td>
+                <td id="draws3"></td>
+                <td id="losses3"></td>
+                <td id="gd3"></td>
             </tr>
             <tr>
-                <td>Losses</td>
-                <td class="table" id="losses"></td>
+                <td id="position4"></td>
+                <td id="team4"></td>
+                <td id="pts4"></td>
+                <td id="gp4"></td>
+                <td id="wins4"></td>
+                <td id="draws4"></td>
+                <td id="losses4"></td>
+                <td id="gd4"></td>
             </tr>
             <tr>
-                <td>Draws</td>
-                <td class="table" id="draws"></td>
+                <td id="position5"></td>
+                <td id="team5"></td>
+                <td id="pts5"></td>
+                <td id="gp5"></td>
+                <td id="wins5"></td>
+                <td id="draws5"></td>
+                <td id="losses5"></td>
+                <td id="gd5"></td>
             </tr>
         </table>
     </div>
+    <p class="citations">Data from football-data.org</p>
 
     <div id="hi"></div>
 

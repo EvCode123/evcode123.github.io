@@ -26,7 +26,7 @@ body {
 
 .positions {
     font-style: fantasy;
-    font-size: 20;
+    font-size: 30px;
     text-align: center;
 }
 
@@ -52,12 +52,8 @@ img {
 
 table {
     background: grey;
-    width: 300px;
-}
-
-.table {
-    background: white;
-    width: 100px;
+    width: 500px;
+    text-align: left;
 }
 
 .tableorganizer {
@@ -66,3 +62,7 @@ table {
     flex-direction: row;
 }
 
+.citations {
+    font-size: 10px;
+    text-align: center;
+}
