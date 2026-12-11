@@ -23,3 +23,9 @@ body {
     font-size: 30px;
     text-align: center;
 }
+
+ .big-crest {
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+ }

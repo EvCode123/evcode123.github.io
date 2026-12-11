@@ -1,10 +1,7 @@
 let ida = ["position", "team", "pts", "gp", "wins","draws", "losses", "gd"];
-const tablePosition = document.getElementById("pltable");
-
-function setup(){
-    let upArrow = createButton("⬆");
-    submitButton.position(pltable.offsetX + 600, pltable.offsetY + 50);
-}
+let startPosition = 0;
+const scrollDown = document.getElementById("scrolldown");
+const scrollUp = document.getElementById("scrollup");
 
 fetch("/standings.json")
     .then(response => {
@@ -12,10 +9,10 @@ fetch("/standings.json")
         return response.json();
     })
     .then(result => {
-        console.log(result);
-        for(let rounds =0; rounds < 5; rounds++){
+         function makeTable() {
+        for(let rounds = 0 + startPosition; rounds < 5 + startPosition; rounds++){
         for(let i = 0; i < ida.length; i++){
-            const changeText = document.getElementById(ida[i] + (rounds+1));
+            const changeText = document.getElementById(ida[i] + (rounds - startPosition + 1));
             if(ida[i] === "position"){
                 changeText.textContent = result.standings[0].table[rounds].position;
             }
@@ -42,5 +39,22 @@ fetch("/standings.json")
             }
         }
     }
-    })
+    }
+        console.log(result);
+        makeTable();
+        scrollDown.onclick = () => {
+    if (startPosition < result.standings[0].table.length - 5) {
+        startPosition++;
+        makeTable();
+    }
+};
+
+scrollUp.onclick = () => {
+    if (startPosition > 0) {
+        startPosition--;
+        makeTable();
+    }
+};
+    }
+)
     .catch(error => console.log('error', error));
