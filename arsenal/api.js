@@ -1,4 +1,10 @@
 let ida = ["position", "team", "pts", "gp", "wins","draws", "losses", "gd"];
+const tablePosition = document.getElementById("pltable");
+
+function setup(){
+    let upArrow = createButton("⬆");
+    submitButton.position(pltable.offsetX + 600, pltable.offsetY + 50);
+}
 
 fetch("/standings.json")
     .then(response => {
