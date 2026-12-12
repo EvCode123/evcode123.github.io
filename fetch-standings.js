@@ -8,7 +8,7 @@ async function main() {
   if (!res2.ok) throw new Error(`API error ${res2.status}`);
 
   const data = await res2.json();
-  fs.writeFileSync("matches.json", JSON.stringify(data, null, 2))
+  fs.writeFileSync("standings.json", JSON.stringify(data, null, 2));
 }
 
 main().catch((err) => {
