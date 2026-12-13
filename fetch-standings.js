@@ -1,6 +1,7 @@
 
 const fs = require("fs");
 async function main() {
+  const test = 0;
   const res2 = await fetch(
     "https://api.football-data.org/v4/competitions/PL/standings",
     { headers: { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN } }
