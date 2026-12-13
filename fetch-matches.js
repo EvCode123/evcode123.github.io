@@ -1,13 +1,13 @@
 
 const fs = require("fs");
 async function main() {
-  const res2 = await fetch(
+  const res = await fetch(
     "https://api.football-data.org/v4/competitions/PL/matches",
     { headers: { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN } }
   );
-  if (!re2s.ok) throw new Error(`API error ${res2.status}`);
+  if (!res.ok) throw new Error(`API error ${res.status}`);
 
-  const data = await res2.json();
+  const data = await res.json();
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
 }
 
