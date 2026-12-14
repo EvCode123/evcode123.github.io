@@ -19,7 +19,7 @@ jobs:
       - run : node fetch-matches.js
         env: 
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN}}
-      - run : node fetch.top-scorers.js 
+      - run : node fetch-top-scorers.js 
         env: 
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN}}
       - run: |
