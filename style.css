@@ -29,3 +29,27 @@ body {
     display: flex;
     justify-content: space-around;
  }
+
+ .tableorganizer {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.citations {
+    font-size: 10px;
+    text-align: center;
+}
+
+ table, th, td {
+  border: 1px solid;
+  text-align: center;
+  width: 600px;
+  height: 50px;
+ }
+
+ .homepagetext {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+ }

@@ -15,10 +15,7 @@ let photo = document.getElementById("timeline");
 let caption = document.getElementById("caption");
 
 photo.onmousemove = function (event) {
-  // Each section is one tenth of the photo's width
   let sectionWidth = photo.width / 10;
-
-  // Section number from 0 to 9
   let section = Math.floor(event.offsetX / sectionWidth);
 
   if (section < 10) {
