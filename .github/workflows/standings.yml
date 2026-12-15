@@ -1,3 +1,6 @@
+# This code was written by AI because I didn't want to constantly run out of API credits but I understand that the code says at 9:17 UTC
+# it runs this and there is a manual run button.
+# When it runs it runs the fetch-standings.js and fetch-matches.js and gives them the FOOTBALL_DATA_TOKEN which is a repository secret and then commits that it was done.
 name: Update standings
 on:
   schedule:
