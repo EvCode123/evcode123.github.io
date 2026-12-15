@@ -25,7 +25,7 @@ function draw(){
         text("Not an option", 30, canvasHeight / 2);
         return;
     }    
-    const position = place[years - 1920];
+    let position = place[years - 1920];
     if (position === null) { 
         text("No league season in " + years, windowWidth, canvasHeight);
         } else {
