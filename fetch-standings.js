@@ -1,4 +1,5 @@
-
+// This was written with AI because the API didn't give example code but all I did was take example code from the first API I used and 
+// had AI adapt it to work for the new API
 const fs = require("fs");
 async function main() {
   const test = 0;
